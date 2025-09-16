@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="gerador-senhas">
+      <h1>Gerador de Senhas</h1>
+      <input type="text" id="display-senha" readonly />
+      <div>
+        <label for="tamanho">Tamanho da senha: <span id="valor-tamanho">12</span></label>
+        <input type="range" id="tamanho" min="4" max="50" value="12" />
+      </div>
+      <div>
+        <label><input type="checkbox" id="incluir-maiusculas" checked /> Incluir Letras Maiúsculas</label>
+        <label><input type="checkbox" id="incluir-minusculas" checked /> Incluir Letras Minúsculas</label>
+        <label><input type="checkbox" id="incluir-numeros" checked /> Incluir Números</label>
+        <label><input type="checkbox" id="incluir-especiais" checked /> Incluir Caracteres Especiais</label>
+      </div>
+      <button id="botao-gerar-senha">Gerar Senha</button>
+      <button id="botao-copiar-senha">Copiar Senha</button>
+
+      <h2>Senhas salvas</h2>
+      <ul id="lista-senhas"></ul>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
